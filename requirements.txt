@@ -1,0 +1,14 @@
+# Minimum versions required by the code.
+#
+# PyTorch: for GPU training, install the CUDA build first, following https://pytorch.org/get-started/locally/
+torch>=2.3
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.1
+imbalanced-learn>=0.10
+scipy>=1.9
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2
+openpyxl>=3.0      # optional: Excel exports
+psutil>=5.9        # optional: memory report in `run_all.py --check`
